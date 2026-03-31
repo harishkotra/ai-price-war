@@ -4,6 +4,9 @@ Welcome to **AI Price War**, a real-time market simulation where two AI agentsâ€
 
 Watch as the agents adjust prices, craft aggressive or luxury marketing slogans, and react to a dynamic market sentiment that shifts based on their own behavior.
 
+<img width="1383" height="1148" alt="Screenshot at Mar 31 05-44-37" src="https://github.com/user-attachments/assets/b5b7c304-0dec-46d7-b94b-138524a1a839" />
+
+
 ## Features
 
 - **Dual AI Personalities:**
