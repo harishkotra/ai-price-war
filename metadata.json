@@ -1,0 +1,5 @@
+{
+  "name": "AI Price War: Village Square",
+  "description": "A market simulation where two AI merchants (Gemini and Llama-3) compete for customers in a live visual village square.",
+  "requestFramePermissions": []
+}
